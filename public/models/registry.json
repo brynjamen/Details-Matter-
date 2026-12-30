@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "baseUrl": "https://huggingface.co/notaneimu/onnx-image-models/resolve/main/",
+  "cacheNamespace": "details-matter-onnx-models-v1",
+  "models": [
+    {
+      "id": "span-2x",
+      "filename": "2x-spanx2-ch48.onnx",
+      "displayName": "SPAN 2x Fast Upscaler",
+      "scale": 2,
+      "version": "1.0.0",
+      "opset": 17,
+      "precision": "fp32",
+      "recommendedTileSize": 192,
+      "overlapPixels": 16,
+      "licence": "Apache-2.0",
+      "licenceUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+      "sourceNote": "Swift Parameter-free Attention Network (SPAN) ch48 2x super-resolution checkpoint converted to ONNX.",
+      "sha256": "PLACEHOLDER_SHA256_2X_SPANX2_CH48_ONNX_VERIFY_BEFORE_R2_DEPLOY"
+    },
+    {
+      "id": "clear-reality-4x",
+      "filename": "4x-ClearRealityV1-fp32-opset17.onnx",
+      "displayName": "ClearReality V1 4x Print Upscaler",
+      "scale": 4,
+      "version": "1.0.0",
+      "opset": 17,
+      "precision": "fp32",
+      "recommendedTileSize": 128,
+      "overlapPixels": 16,
+      "licence": "CC-BY-4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceNote": "ClearReality V1 4x photographic super-resolution model exported to FP32 ONNX opset 17.",
+      "sha256": "PLACEHOLDER_SHA256_4X_CLEARREALITYV1_FP32_OPSET17_ONNX_VERIFY_BEFORE_R2_DEPLOY"
+    }
+  ]
+}

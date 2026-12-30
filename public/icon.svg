@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Details Matter">
+  <rect width="512" height="512" rx="112" fill="#1F5C44" />
+  <rect x="92" y="108" width="328" height="296" rx="34" fill="#FAF9F6" />
+  <rect x="122" y="138" width="268" height="200" rx="20" fill="#EBF3EF" />
+  <circle cx="204" cy="204" r="28" fill="#D9A726" />
+  <path d="M122 308 L206 230 L272 288 L322 246 L390 310 L390 338 L122 338 Z" fill="#1F5C44" />
+  <path d="M354 156 L364 182 L390 192 L364 202 L354 228 L344 202 L318 192 L344 182 Z" fill="#1F5C44" />
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "Details Matter",
+  "description": "A completely free, 100% private, browser-based photo editor with a calm, jargon-free Easy Mode and a full Pro Studio darkroom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
